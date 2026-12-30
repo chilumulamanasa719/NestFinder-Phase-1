@@ -58,11 +58,12 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 ## Additional Research Record – 30 December 2026
 
 ### 1. Interview Question Verification
-- Parent and student interview questions must be checked against the original interview notes.
-- Status: Pending verification.
-- The exact parent and student interview questions asked during the interviews are documented in `interview-questions-and-responses.md`.
-- Participant responses for all nine interviews are included in the same file.
-- The consolidated interview record was added to the repository on 30 December 2026.
+
+- Parent interview questions and responses were recorded in Notepad during the interview calls on 19 December 2026.
+- Student interview questions and responses were recorded in the WhatsApp chat titled `NestFinder Student Interviews` on 19 December 2026.
+- The original parent notes and student WhatsApp chat are the source records.
+- The file `interview-questions-and-responses.md` is a consolidated copy created on 30 December 2026.
+- Verification status: The questions and responses are documented from the available original interview records.
 
 ### 2. Research Timeline
 - Research plan schedule: 18–19 December 2026.
@@ -73,9 +74,12 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 - Research findings approval: Pooja Agarwal approved the findings for all nine participants on 29 December 2026.
 
 ### 3. Problem Prioritisation
-- The nine identified problems remain team proposals.
+
+- The nine identified problems are team proposals only.
 - They are not confirmed client requirements or approved priorities.
 - Client selection is pending.
+- These proposals must remain separate from the client's previously confirmed requirements.
+- The nine problems will become prioritised only after Pooja selects them.
 
 **Consent record:**
 - Asha (Parent): Written consent – 18 December; interview – 19 December 2026.
