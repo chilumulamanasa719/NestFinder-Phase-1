@@ -74,6 +74,24 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 - Client selection is pending.
 
 
+### 1. Interview Question Record
+
+**Parent Interview Questions**
+1. What is your biggest concern when selecting a hostel?
+2. What information do you check before booking?
+3. Do you want to see safety information in the app?
+4. Would you prefer to book online?
+5. What would make you trust the app?
+
+**Student Interview Questions**
+1. What is the most important thing you look for in a hostel?
+2. How do you prefer to search for hostels?
+3. What facilities do you expect?
+4. What problems do you face when choosing a hostel?
+5. What features would you like in NestFinder?
+
+**Verification status:** These questions have been transcribed from the team's available interview notes. No separate original question document was saved, so verification against an original source is not possible.
+
 
 ---
 
