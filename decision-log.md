@@ -83,6 +83,16 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 - These proposals must remain separate from the client's previously confirmed requirements.
 - The nine problems will become prioritised only after Pooja selects them.
 
+### Client Clarification – 30 December 2026
+
+Pooja Agarwal confirmed that all nine problems must remain team proposals based on research findings.
+
+They must remain separate from the client's previously confirmed requirements until the client selects the problems to prioritise.
+
+Status: Awaiting client selection.
+
+No problems have been marked as client-approved priorities.
+
 **Consent record:**
 - Asha (Parent): Written consent – 18 December; interview – 19 December 2026.
 - Nandu (Parent): Written consent – 18 December; interview – 19 December 2026.
@@ -116,5 +126,3 @@ All nine participants agreed to written note-taking. No audio recordings were ma
 
 **Wording status:** These questions are the team's written record based on the Notepad notes from parent phone calls and the WhatsApp chat with students. They are not claimed as verified, word-for-word copies of a separate original question document.
 
-
-**Recorded by:** Manasa Chilumula
