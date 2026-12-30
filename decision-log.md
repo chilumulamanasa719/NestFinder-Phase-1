@@ -73,6 +73,19 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 - They are not confirmed client requirements or approved priorities.
 - Client selection is pending.
 
+**Consent record:**
+- Asha (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Nandu (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Srinu (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Srija (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Padma (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Ramu (Parent): Written consent – 18 December; interview – 19 December 2026.
+- Amulya (Student): Written consent – 19 December; interview – 19 December 2026.
+- Uma (Student, under 18): Guardian's written permission – 18 December; Uma's own agreement – 19 December before the interview; interview – 19 December 2026.
+- Sahithi (Student): Written consent – 19 December; interview – 19 December 2026.
+
+All nine participants agreed to written note-taking. No audio recordings were made.
+
 
 ### 1. Interview Question Record
 
@@ -92,7 +105,5 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 
 **Verification status:** These questions have been transcribed from the team's available interview notes. No separate original question document was saved, so verification against an original source is not possible.
 
-
----
 
 **Recorded by:** Manasa Chilumula
