@@ -60,6 +60,9 @@ Pooja Agarwal confirmed this position on 21 December 2026.
 ### 1. Interview Question Verification
 - Parent and student interview questions must be checked against the original interview notes.
 - Status: Pending verification.
+- The exact parent and student interview questions asked during the interviews are documented in `interview-questions-and-responses.md`.
+- Participant responses for all nine interviews are included in the same file.
+- The consolidated interview record was added to the repository on 30 December 2026.
 
 ### 2. Research Timeline
 - Research plan schedule: 18–19 December 2026.
